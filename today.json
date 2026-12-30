@@ -1,7 +1,225 @@
 {
-  "date": "2026-12-29",
-  "questions": [
-    {"cat": "irish", "q": "What does 'cat' mean in Irish?", "a": "Cat", "w": ["Dog", "Horse", "Fish"], "fact": "Some Irish words are the same as English - 'cat' is spelled the same!"},
-    {"cat": "facts", "q": "How many colours are in a rainbow?", "a": "7", "w": ["5", "6", "9"], "fact": "Red, orange, yellow, green, blue, indigo and violet."}
-  ]
+    "date":  "2026-12-30",
+    "questions":  [
+                      {
+                          "cat":  "irish",
+                          "q":  "What does \u0027bád\u0027 mean in Irish?",
+                          "a":  "Boat",
+                          "w":  [
+                                    "Bed",
+                                    "Bag",
+                                    "Ball"
+                                ],
+                          "fact":  "Did you know? \u0027Bád\u0027 is said \u0027bawd\u0027 and it\u0027s a boat on the water!"
+                      },
+                      {
+                          "cat":  "irish",
+                          "q":  "What does \u0027doras\u0027 mean in Irish?",
+                          "a":  "Door",
+                          "w":  [
+                                    "Window",
+                                    "Roof",
+                                    "Floor"
+                                ],
+                          "fact":  "Did you know? \u0027Doras\u0027 sounds like \u0027DUR-us\u0027. The Irish for window is \u0027fuinneog\u0027."
+                      },
+                      {
+                          "cat":  "irish",
+                          "q":  "What number is \u0027naoi\u0027 in Irish?",
+                          "a":  "9",
+                          "w":  [
+                                    "6",
+                                    "8",
+                                    "10"
+                                ],
+                          "fact":  "Did you know? \u0027Naoi\u0027 sounds like \u0027nee\u0027. Ten is \u0027deich\u0027."
+                      },
+                      {
+                          "cat":  "irish",
+                          "q":  "What does \u0027Dé Máirt\u0027 mean in Irish?",
+                          "a":  "Tuesday",
+                          "w":  [
+                                    "Monday",
+                                    "Wednesday",
+                                    "Friday"
+                                ],
+                          "fact":  "Did you know? \u0027Dé Máirt\u0027 is said \u0027jay mawrt\u0027. Monday is \u0027Dé Luain\u0027."
+                      },
+                      {
+                          "cat":  "irish",
+                          "q":  "What does \u0027Cén t-ainm atá ort?\u0027 mean?",
+                          "a":  "What is your name?",
+                          "w":  [
+                                    "How are you?",
+                                    "Where do you live?",
+                                    "How old are you?"
+                                ],
+                          "fact":  "Did you know? You answer with \u0027Is mise...\u0027 which means \u0027I am...\u0027."
+                      },
+                      {
+                          "cat":  "kpop",
+                          "q":  "How many members does the group SEVENTEEN have?",
+                          "a":  "13",
+                          "w":  [
+                                    "7",
+                                    "10",
+                                    "17"
+                                ],
+                          "fact":  "Did you know? Despite the name, SEVENTEEN has 13 members in three units."
+                      },
+                      {
+                          "cat":  "kpop",
+                          "q":  "What are the fans of TOMORROW X TOGETHER called?",
+                          "a":  "MOA",
+                          "w":  [
+                                    "ARMY",
+                                    "ONCE",
+                                    "STAY"
+                                ],
+                          "fact":  "Did you know? TOMORROW X TOGETHER is often shortened to TXT, and its fans are MOA!"
+                      },
+                      {
+                          "cat":  "kpop",
+                          "q":  "Which group sings the hit song \u0027Butter\u0027?",
+                          "a":  "BTS",
+                          "w":  [
+                                    "TWICE",
+                                    "BLACKPINK",
+                                    "Stray Kids"
+                                ],
+                          "fact":  "Did you know? \u0027Butter\u0027 came out in 2021 and was a huge worldwide hit."
+                      },
+                      {
+                          "cat":  "kpop",
+                          "q":  "Which group sings \u0027Pink Venom\u0027?",
+                          "a":  "BLACKPINK",
+                          "w":  [
+                                    "BTS",
+                                    "TWICE",
+                                    "ITZY"
+                                ],
+                          "fact":  "Did you know? BLACKPINK\u0027s Jisoo, Jennie, Rosé and Lisa released \u0027Pink Venom\u0027 in 2022."
+                      },
+                      {
+                          "cat":  "music",
+                          "q":  "Which Irish band sang the song \u0027Zombie\u0027?",
+                          "a":  "The Cranberries",
+                          "w":  [
+                                    "Westlife",
+                                    "The Corrs",
+                                    "Boyzone"
+                                ],
+                          "fact":  "Did you know? The Cranberries formed in Limerick, Ireland."
+                      },
+                      {
+                          "cat":  "music",
+                          "q":  "How many strings does a violin have?",
+                          "a":  "4",
+                          "w":  [
+                                    "3",
+                                    "5",
+                                    "6"
+                                ],
+                          "fact":  "Did you know? A violin is played with a bow and its strings are tuned G, D, A and E."
+                      },
+                      {
+                          "cat":  "music",
+                          "q":  "Who sang \u0027Birds of a Feather\u0027?",
+                          "a":  "Billie Eilish",
+                          "w":  [
+                                    "Taylor Swift",
+                                    "Dua Lipa",
+                                    "Ariana Grande"
+                                ],
+                          "fact":  "Did you know? Billie Eilish wrote her songs with her brother Finneas."
+                      },
+                      {
+                          "cat":  "art",
+                          "q":  "What colour do you get mixing blue and white?",
+                          "a":  "Light blue",
+                          "w":  [
+                                    "Green",
+                                    "Purple",
+                                    "Grey"
+                                ],
+                          "fact":  "Did you know? Adding white to a colour makes a lighter shade called a \u0027tint\u0027."
+                      },
+                      {
+                          "cat":  "art",
+                          "q":  "Which artist painted a famous set of \u0027Sunflowers\u0027?",
+                          "a":  "Vincent van Gogh",
+                          "w":  [
+                                    "Claude Monet",
+                                    "Pablo Picasso",
+                                    "Leonardo da Vinci"
+                                ],
+                          "fact":  "Did you know? Van Gogh painted several versions of his sunflowers in bright yellow."
+                      },
+                      {
+                          "cat":  "ireland",
+                          "q":  "Which river flows through the middle of Dublin?",
+                          "a":  "The Liffey",
+                          "w":  [
+                                    "The Shannon",
+                                    "The Lee",
+                                    "The Boyne"
+                                ],
+                          "fact":  "Did you know? Dublin\u0027s famous Ha\u0027penny Bridge crosses the River Liffey."
+                      },
+                      {
+                          "cat":  "ireland",
+                          "q":  "In Irish legend, which fish gave Fionn mac Cumhaill great wisdom?",
+                          "a":  "The Salmon of Knowledge",
+                          "w":  [
+                                    "The Golden Trout",
+                                    "The Giant Eel",
+                                    "The Silver Pike"
+                                ],
+                          "fact":  "Did you know? Fionn burned his thumb cooking the salmon, then sucked it and gained all its wisdom!"
+                      },
+                      {
+                          "cat":  "ireland",
+                          "q":  "Which Irish sport is the women\u0027s version of hurling?",
+                          "a":  "Camogie",
+                          "w":  [
+                                    "Rounders",
+                                    "Shinty",
+                                    "Netball"
+                                ],
+                          "fact":  "Did you know? Camogie is played with a stick called a camán and a small ball called a sliotar."
+                      },
+                      {
+                          "cat":  "facts",
+                          "q":  "Which planet is famous for its bright rings?",
+                          "a":  "Saturn",
+                          "w":  [
+                                    "Mars",
+                                    "Venus",
+                                    "Mercury"
+                                ],
+                          "fact":  "Did you know? Saturn\u0027s rings are made mostly of chunks of ice and rock."
+                      },
+                      {
+                          "cat":  "facts",
+                          "q":  "At what temperature does water boil, in degrees Celsius?",
+                          "a":  "100",
+                          "w":  [
+                                    "50",
+                                    "90",
+                                    "212"
+                                ],
+                          "fact":  "Did you know? Water freezes at 0 degrees Celsius and boils at 100."
+                      },
+                      {
+                          "cat":  "facts",
+                          "q":  "In Minecraft, which block do you need to build a Nether portal?",
+                          "a":  "Obsidian",
+                          "w":  [
+                                    "Diamond",
+                                    "Bedrock",
+                                    "Cobblestone"
+                                ],
+                          "fact":  "Did you know? Obsidian forms when flowing water meets still lava in Minecraft."
+                      }
+                  ]
 }
