@@ -1,225 +1,225 @@
 {
-    "date":  "2026-12-30",
+    "date":  "2026-12-31",
     "questions":  [
                       {
-                          "cat":  "irish",
-                          "q":  "What does \u0027cat\u0027 mean in Irish?",
-                          "a":  "Cat",
-                          "w":  [
-                                    "Cap",
-                                    "Cow",
-                                    "Car"
-                                ],
-                          "fact":  "Did you know? \u0027Cat\u0027 is spelled just like the English word and sounds the same too!"
-                      },
-                      {
-                          "cat":  "irish",
-                          "q":  "What number is \u0027ceathair\u0027 in Irish?",
-                          "a":  "4",
-                          "w":  [
-                                    "2",
-                                    "6",
-                                    "9"
-                                ],
-                          "fact":  "Did you know? \u0027Ceathair\u0027 is said \u0027KAH-her\u0027. Five is \u0027cúig\u0027."
-                      },
-                      {
-                          "cat":  "irish",
-                          "q":  "What does \u0027Dé Céadaoin\u0027 mean in Irish?",
-                          "a":  "Wednesday",
-                          "w":  [
-                                    "Tuesday",
-                                    "Thursday",
-                                    "Sunday"
-                                ],
-                          "fact":  "Did you know? \u0027Dé Céadaoin\u0027 is said \u0027jay KAY-deen\u0027."
-                      },
-                      {
-                          "cat":  "irish",
-                          "q":  "What does \u0027oráiste\u0027 mean in Irish?",
-                          "a":  "Orange",
-                          "w":  [
-                                    "Apple",
-                                    "Banana",
-                                    "Lemon"
-                                ],
-                          "fact":  "Did you know? \u0027Oráiste\u0027 is said \u0027OR-ash-tcha\u0027 and it\u0027s also a colour in Irish!"
-                      },
-                      {
-                          "cat":  "irish",
-                          "q":  "What does \u0027bláth\u0027 mean in Irish?",
-                          "a":  "Flower",
-                          "w":  [
-                                    "Tree",
-                                    "Leaf",
-                                    "Grass"
-                                ],
-                          "fact":  "Did you know? \u0027Bláth\u0027 sounds like \u0027blah\u0027. Flowers bloom in spring, which is \u0027an t-earrach\u0027."
-                      },
-                      {
                           "cat":  "kpop",
-                          "q":  "What are the fans of ENHYPEN called?",
-                          "a":  "ENGENE",
-                          "w":  [
-                                    "MOA",
-                                    "CARAT",
-                                    "MIDZY"
-                                ],
-                          "fact":  "Did you know? ENGENE is a mix of \u0027ENHYPEN\u0027 and \u0027gene\u0027, meaning fans and the group are connected."
-                      },
-                      {
-                          "cat":  "kpop",
-                          "q":  "What are the fans of SEVENTEEN called?",
-                          "a":  "CARAT",
-                          "w":  [
-                                    "ARMY",
-                                    "ONCE",
-                                    "BLINK"
-                                ],
-                          "fact":  "Did you know? A carat measures diamonds, so SEVENTEEN\u0027s fans are their precious diamonds!"
-                      },
-                      {
-                          "cat":  "kpop",
-                          "q":  "What are the fans of ITZY called?",
-                          "a":  "MIDZY",
+                          "q":  "What are the fans of TOMORROW X TOGETHER (TXT) called?",
+                          "a":  "MOA",
                           "w":  [
                                     "STAY",
-                                    "ONCE",
+                                    "CARAT",
                                     "ENGENE"
                                 ],
-                          "fact":  "Did you know? MIDZY is said \u0027MID-zee\u0027 and it\u0027s the name of ITZY\u0027s fan club."
+                          "fact":  "Did you know? MOA stands for \u0027Moments Of Alwaysness\u0027, about fans and the group sharing moments together."
                       },
                       {
                           "cat":  "kpop",
-                          "q":  "Which group sings the song \u0027God\u0027s Menu\u0027?",
-                          "a":  "Stray Kids",
+                          "q":  "Which group sings \u0027What Is Love?\u0027 and \u0027Fancy\u0027?",
+                          "a":  "TWICE",
                           "w":  [
-                                    "BTS",
+                                    "BLACKPINK",
+                                    "aespa",
+                                    "NewJeans"
+                                ],
+                          "fact":  "Did you know? The members of TWICE were chosen on a Korean TV show called \u0027Sixteen\u0027 in 2015."
+                      },
+                      {
+                          "cat":  "kpop",
+                          "q":  "Which group sings \u0027DDU-DU DDU-DU\u0027?",
+                          "a":  "BLACKPINK",
+                          "w":  [
                                     "TWICE",
-                                    "ITZY"
+                                    "ITZY",
+                                    "IVE"
                                 ],
-                          "fact":  "Did you know? Stray Kids\u0027 fans are called STAY, and the group often writes its own songs."
+                          "fact":  "Did you know? \u0027DDU-DU DDU-DU\u0027 was the first music video by a K-pop group to reach 1 billion views on YouTube."
+                      },
+                      {
+                          "cat":  "kpop",
+                          "q":  "Which group\u0027s name is made by mixing up the letters of \u0027I\u0027M FEARLESS\u0027?",
+                          "a":  "LE SSERAFIM",
+                          "w":  [
+                                    "ENHYPEN",
+                                    "SEVENTEEN",
+                                    "Stray Kids"
+                                ],
+                          "fact":  "Did you know? A word made by mixing up the letters of other words is called an anagram. Try making one from your own name!"
                       },
                       {
                           "cat":  "music",
-                          "q":  "Who sang the hit song \u0027Blinding Lights\u0027?",
-                          "a":  "The Weeknd",
+                          "q":  "Who sang \u0027Hello\u0027 and \u0027Rolling in the Deep\u0027?",
+                          "a":  "Adele",
                           "w":  [
-                                    "Ed Sheeran",
-                                    "Harry Styles",
-                                    "Bruno Mars"
+                                    "Dua Lipa",
+                                    "Rihanna",
+                                    "Katy Perry"
                                 ],
-                          "fact":  "Did you know? \u0027Blinding Lights\u0027 came out in 2019 and was streamed billions of times."
+                          "fact":  "Did you know? Adele named her albums after ages in her life: 19, 21, 25 and 30."
                       },
                       {
                           "cat":  "music",
-                          "q":  "Which Irish singer sang \u0027Nothing Compares 2 U\u0027?",
-                          "a":  "Sinéad O\u0027Connor",
+                          "q":  "Which Irish singer from County Donegal had a big hit with \u0027Orinoco Flow\u0027?",
+                          "a":  "Enya",
                           "w":  [
-                                    "Enya",
-                                    "Dolores O\u0027Riordan",
-                                    "Hozier"
+                                    "Imelda May",
+                                    "Andrea Corr",
+                                    "Sinéad O\u0027Connor"
                                 ],
-                          "fact":  "Did you know? Sinéad O\u0027Connor was born in Dublin and her version of this song went to number 1 in 1990."
+                          "fact":  "Did you know? Enya grew up speaking Irish in Gaoth Dobhair, and she builds up her songs by recording her voice many times."
                       },
                       {
                           "cat":  "music",
-                          "q":  "Which family of instruments do drums belong to?",
-                          "a":  "Percussion",
+                          "q":  "What do you use to play a violin so the strings make long, smooth notes?",
+                          "a":  "A bow",
                           "w":  [
-                                    "Strings",
-                                    "Woodwind",
-                                    "Brass"
+                                    "A drumstick",
+                                    "A hammer",
+                                    "A mouthpiece"
                                 ],
-                          "fact":  "Did you know? Percussion instruments make sound when you hit, shake or scrape them."
+                          "fact":  "Did you know? A violin and a fiddle are the same instrument! It is usually called a fiddle in Irish traditional music."
                       },
                       {
                           "cat":  "art",
-                          "q":  "Which artist painted \u0027The Scream\u0027?",
-                          "a":  "Edvard Munch",
+                          "q":  "Which artist painted a famous set of pictures called \u0027Sunflowers\u0027?",
+                          "a":  "Vincent van Gogh",
                           "w":  [
-                                    "Claude Monet",
+                                    "Leonardo da Vinci",
                                     "Pablo Picasso",
-                                    "Vincent van Gogh"
+                                    "Edvard Munch"
                                 ],
-                          "fact":  "Did you know? Edvard Munch was a Norwegian painter, and \u0027The Scream\u0027 is one of the most famous paintings in the world."
+                          "fact":  "Did you know? Van Gogh painted some of his sunflowers to decorate a bedroom for his friend, the artist Paul Gauguin."
                       },
                       {
                           "cat":  "art",
-                          "q":  "How many sides does a pentagon have?",
-                          "a":  "5",
+                          "q":  "What is the Japanese art of folding paper called?",
+                          "a":  "Origami",
                           "w":  [
-                                    "4",
+                                    "Karaoke",
+                                    "Haiku",
+                                    "Sudoku"
+                                ],
+                          "fact":  "Did you know? \u0027Origami\u0027 comes from the Japanese words for \u0027fold\u0027 and \u0027paper\u0027. The paper crane is one of its most famous shapes."
+                      },
+                      {
+                          "cat":  "irish",
+                          "q":  "What does \u0027doras\u0027 mean in Irish?",
+                          "a":  "Door",
+                          "w":  [
+                                    "Window",
+                                    "Chair",
+                                    "Floor"
+                                ],
+                          "fact":  "Did you know? \u0027Doras\u0027 is said \u0027DUR-us\u0027. \u0027Dún an doras\u0027 means \u0027close the door\u0027."
+                      },
+                      {
+                          "cat":  "irish",
+                          "q":  "Which season is \u0027an samhradh\u0027 in Irish?",
+                          "a":  "Summer",
+                          "w":  [
+                                    "Spring",
+                                    "Autumn",
+                                    "Winter"
+                                ],
+                          "fact":  "Did you know? \u0027Samhradh\u0027 is said \u0027SOW-rah\u0027, where \u0027sow\u0027 rhymes with \u0027cow\u0027. Winter is \u0027an geimhreadh\u0027."
+                      },
+                      {
+                          "cat":  "irish",
+                          "q":  "What number is \u0027naoi\u0027 in Irish?",
+                          "a":  "9",
+                          "w":  [
+                                    "3",
                                     "6",
-                                    "8"
+                                    "10"
                                 ],
-                          "fact":  "Did you know? \u0027Penta\u0027 means five. The Pentagon building in the USA has five sides too!"
+                          "fact":  "Did you know? \u0027Naoi\u0027 is said \u0027nee\u0027. It comes between \u0027ocht\u0027 (8) and \u0027deich\u0027 (10)."
+                      },
+                      {
+                          "cat":  "irish",
+                          "q":  "What does \u0027máthair\u0027 mean in Irish?",
+                          "a":  "Mother",
+                          "w":  [
+                                    "Father",
+                                    "Sister",
+                                    "Grandfather"
+                                ],
+                          "fact":  "Did you know? \u0027Máthair\u0027 is said \u0027MAW-her\u0027. Many children in Ireland say \u0027Mam\u0027 or \u0027Mamaí\u0027."
+                      },
+                      {
+                          "cat":  "irish",
+                          "q":  "Which animal is a \u0027coinín\u0027 in Irish?",
+                          "a":  "Rabbit",
+                          "w":  [
+                                    "Squirrel",
+                                    "Hen",
+                                    "Goat"
+                                ],
+                          "fact":  "Did you know? \u0027Coinín\u0027 is said \u0027kun-EEN\u0027. Rabbits live in burrows, and a group of burrows is called a warren."
                       },
                       {
                           "cat":  "ireland",
-                          "q":  "Which stadium in Dublin is the home of Gaelic games?",
-                          "a":  "Croke Park",
+                          "q":  "In the Irish legend, what were the Children of Lir turned into?",
+                          "a":  "Swans",
                           "w":  [
-                                    "Wembley",
-                                    "Anfield",
-                                    "Camp Nou"
+                                    "Seals",
+                                    "Salmon",
+                                    "Deer"
                                 ],
-                          "fact":  "Did you know? Croke Park hosts the All-Ireland finals in hurling and Gaelic football."
+                          "fact":  "Did you know? In the legend, the four children were swans for 900 years, but they kept their beautiful singing voices."
                       },
                       {
                           "cat":  "ireland",
-                          "q":  "What are the police in Ireland called?",
-                          "a":  "Gardaí",
+                          "q":  "What is the biggest lake on the island of Ireland?",
+                          "a":  "Lough Neagh",
                           "w":  [
-                                    "Rangers",
-                                    "Sheriffs",
-                                    "Gaelic Guards"
+                                    "Lough Corrib",
+                                    "Lough Derg",
+                                    "Lough Ree"
                                 ],
-                          "fact":  "Did you know? \u0027Gardaí\u0027 is said \u0027GAR-dee\u0027. One police officer is a \u0027Garda\u0027."
+                          "fact":  "Did you know? Legend says Lough Neagh was made when Fionn Mac Cumhaill scooped up a huge lump of earth and threw it!"
                       },
                       {
                           "cat":  "ireland",
-                          "q":  "In which province of Ireland is Galway?",
-                          "a":  "Connacht",
+                          "q":  "How many players from one team are on the pitch in a senior inter-county hurling match?",
+                          "a":  "15",
                           "w":  [
-                                    "Leinster",
-                                    "Munster",
-                                    "Ulster"
+                                    "7",
+                                    "11",
+                                    "20"
                                 ],
-                          "fact":  "Did you know? Ireland has four provinces: Leinster, Munster, Connacht and Ulster."
+                          "fact":  "Did you know? In hurling, a goal is worth 3 points, and hitting the ball over the crossbar is worth 1 point."
                       },
                       {
                           "cat":  "facts",
-                          "q":  "Which planet is known as the Red Planet?",
-                          "a":  "Mars",
+                          "q":  "What is a baby kangaroo called?",
+                          "a":  "A joey",
                           "w":  [
-                                    "Venus",
-                                    "Jupiter",
-                                    "Mercury"
+                                    "A cub",
+                                    "A kid",
+                                    "A calf"
                                 ],
-                          "fact":  "Did you know? Mars looks red because its dusty ground contains lots of iron rust."
+                          "fact":  "Did you know? A newborn joey is only about the size of a jellybean! It grows in its mum\u0027s pouch."
                       },
                       {
                           "cat":  "facts",
-                          "q":  "In Pokémon, what does Charmander evolve into?",
-                          "a":  "Charmeleon",
+                          "q":  "Who was the first person to walk on the Moon?",
+                          "a":  "Neil Armstrong",
                           "w":  [
-                                    "Charizard",
-                                    "Squirtle",
-                                    "Bulbasaur"
+                                    "Buzz Aldrin",
+                                    "Yuri Gagarin",
+                                    "Tim Peake"
                                 ],
-                          "fact":  "Did you know? Charmander evolves into Charmeleon, which later evolves into Charizard."
+                          "fact":  "Did you know? Neil Armstrong stepped onto the Moon in July 1969. Buzz Aldrin followed him about 20 minutes later."
                       },
                       {
                           "cat":  "facts",
-                          "q":  "Which animal is the tallest in the world?",
-                          "a":  "Giraffe",
+                          "q":  "In Minecraft, which block do you use to build a Nether portal frame?",
+                          "a":  "Obsidian",
                           "w":  [
-                                    "Elephant",
-                                    "Ostrich",
-                                    "Camel"
+                                    "Cobblestone",
+                                    "Glass",
+                                    "Sandstone"
                                 ],
-                          "fact":  "Did you know? A giraffe can grow taller than 5 metres, and it has the same number of neck bones as you!"
+                          "fact":  "Did you know? Obsidian is real! It is a shiny black volcanic glass that forms when lava cools very quickly."
                       }
                   ]
 }
