@@ -1,225 +1,225 @@
 {
-    "date":  "2026-12-31",
+    "date":  "2027-01-01",
     "questions":  [
                       {
                           "cat":  "kpop",
-                          "q":  "What are the fans of TOMORROW X TOGETHER (TXT) called?",
-                          "a":  "MOA",
+                          "q":  "K-pop stars often greet fans with \u0027annyeong\u0027. What does this Korean word mean?",
+                          "a":  "Hi",
                           "w":  [
+                                    "Thank you",
+                                    "Sorry",
+                                    "Congratulations"
+                                ],
+                          "fact":  "Did you know? Friends can use \u0027annyeong\u0027 to say both \u0027hi\u0027 and \u0027bye\u0027. The more polite way to say hello is \u0027annyeonghaseyo\u0027."
+                      },
+                      {
+                          "cat":  "kpop",
+                          "q":  "What are the fans of the group ATEEZ called?",
+                          "a":  "ATINY",
+                          "w":  [
+                                    "ARMY",
                                     "STAY",
-                                    "CARAT",
-                                    "ENGENE"
+                                    "MOA"
                                 ],
-                          "fact":  "Did you know? MOA stands for \u0027Moments Of Alwaysness\u0027, about fans and the group sharing moments together."
+                          "fact":  "Did you know? ATINY is a mix of \u0027ATEEZ\u0027 and \u0027destiny\u0027."
                       },
                       {
                           "cat":  "kpop",
-                          "q":  "Which group sings \u0027What Is Love?\u0027 and \u0027Fancy\u0027?",
-                          "a":  "TWICE",
+                          "q":  "Which group are Bang Chan, Felix and Hyunjin in?",
+                          "a":  "Stray Kids",
                           "w":  [
-                                    "BLACKPINK",
-                                    "aespa",
-                                    "NewJeans"
-                                ],
-                          "fact":  "Did you know? The members of TWICE were chosen on a Korean TV show called \u0027Sixteen\u0027 in 2015."
-                      },
-                      {
-                          "cat":  "kpop",
-                          "q":  "Which group sings \u0027DDU-DU DDU-DU\u0027?",
-                          "a":  "BLACKPINK",
-                          "w":  [
-                                    "TWICE",
-                                    "ITZY",
-                                    "IVE"
-                                ],
-                          "fact":  "Did you know? \u0027DDU-DU DDU-DU\u0027 was the first music video by a K-pop group to reach 1 billion views on YouTube."
-                      },
-                      {
-                          "cat":  "kpop",
-                          "q":  "Which group\u0027s name is made by mixing up the letters of \u0027I\u0027M FEARLESS\u0027?",
-                          "a":  "LE SSERAFIM",
-                          "w":  [
-                                    "ENHYPEN",
+                                    "BTS",
                                     "SEVENTEEN",
-                                    "Stray Kids"
+                                    "ATEEZ"
                                 ],
-                          "fact":  "Did you know? A word made by mixing up the letters of other words is called an anagram. Try making one from your own name!"
+                          "fact":  "Did you know? Bang Chan and Felix both grew up in Sydney, Australia, before they became K-pop stars."
+                      },
+                      {
+                          "cat":  "kpop",
+                          "q":  "What is the boy band in the film KPop Demon Hunters called?",
+                          "a":  "Saja Boys",
+                          "w":  [
+                                    "Tiger Boys",
+                                    "Soda Kings",
+                                    "Moon Boys"
+                                ],
+                          "fact":  "Did you know? \u0027Saja\u0027 is a Korean word for \u0027lion\u0027. One of the band\u0027s catchy songs is called \u0027Soda Pop\u0027."
                       },
                       {
                           "cat":  "music",
-                          "q":  "Who sang \u0027Hello\u0027 and \u0027Rolling in the Deep\u0027?",
-                          "a":  "Adele",
+                          "q":  "Who sang \u0027Firework\u0027 and \u0027Roar\u0027?",
+                          "a":  "Katy Perry",
                           "w":  [
-                                    "Dua Lipa",
-                                    "Rihanna",
-                                    "Katy Perry"
+                                    "Adele",
+                                    "Billie Eilish",
+                                    "Dua Lipa"
                                 ],
-                          "fact":  "Did you know? Adele named her albums after ages in her life: 19, 21, 25 and 30."
+                          "fact":  "Did you know? The \u0027Roar\u0027 music video is set in a jungle, with Katy Perry making friends with the animals."
                       },
                       {
                           "cat":  "music",
-                          "q":  "Which Irish singer from County Donegal had a big hit with \u0027Orinoco Flow\u0027?",
-                          "a":  "Enya",
-                          "w":  [
-                                    "Imelda May",
-                                    "Andrea Corr",
-                                    "Sinéad O\u0027Connor"
-                                ],
-                          "fact":  "Did you know? Enya grew up speaking Irish in Gaoth Dobhair, and she builds up her songs by recording her voice many times."
-                      },
-                      {
-                          "cat":  "music",
-                          "q":  "What do you use to play a violin so the strings make long, smooth notes?",
-                          "a":  "A bow",
-                          "w":  [
-                                    "A drumstick",
-                                    "A hammer",
-                                    "A mouthpiece"
-                                ],
-                          "fact":  "Did you know? A violin and a fiddle are the same instrument! It is usually called a fiddle in Irish traditional music."
-                      },
-                      {
-                          "cat":  "art",
-                          "q":  "Which artist painted a famous set of pictures called \u0027Sunflowers\u0027?",
-                          "a":  "Vincent van Gogh",
-                          "w":  [
-                                    "Leonardo da Vinci",
-                                    "Pablo Picasso",
-                                    "Edvard Munch"
-                                ],
-                          "fact":  "Did you know? Van Gogh painted some of his sunflowers to decorate a bedroom for his friend, the artist Paul Gauguin."
-                      },
-                      {
-                          "cat":  "art",
-                          "q":  "What is the Japanese art of folding paper called?",
-                          "a":  "Origami",
-                          "w":  [
-                                    "Karaoke",
-                                    "Haiku",
-                                    "Sudoku"
-                                ],
-                          "fact":  "Did you know? \u0027Origami\u0027 comes from the Japanese words for \u0027fold\u0027 and \u0027paper\u0027. The paper crane is one of its most famous shapes."
-                      },
-                      {
-                          "cat":  "irish",
-                          "q":  "What does \u0027doras\u0027 mean in Irish?",
-                          "a":  "Door",
-                          "w":  [
-                                    "Window",
-                                    "Chair",
-                                    "Floor"
-                                ],
-                          "fact":  "Did you know? \u0027Doras\u0027 is said \u0027DUR-us\u0027. \u0027Dún an doras\u0027 means \u0027close the door\u0027."
-                      },
-                      {
-                          "cat":  "irish",
-                          "q":  "Which season is \u0027an samhradh\u0027 in Irish?",
-                          "a":  "Summer",
-                          "w":  [
-                                    "Spring",
-                                    "Autumn",
-                                    "Winter"
-                                ],
-                          "fact":  "Did you know? \u0027Samhradh\u0027 is said \u0027SOW-rah\u0027, where \u0027sow\u0027 rhymes with \u0027cow\u0027. Winter is \u0027an geimhreadh\u0027."
-                      },
-                      {
-                          "cat":  "irish",
-                          "q":  "What number is \u0027naoi\u0027 in Irish?",
-                          "a":  "9",
+                          "q":  "How many finger holes does a normal tin whistle have?",
+                          "a":  "6",
                           "w":  [
                                     "3",
-                                    "6",
-                                    "10"
+                                    "10",
+                                    "12"
                                 ],
-                          "fact":  "Did you know? \u0027Naoi\u0027 is said \u0027nee\u0027. It comes between \u0027ocht\u0027 (8) and \u0027deich\u0027 (10)."
+                          "fact":  "Did you know? The tin whistle is a favourite in Irish traditional music. In Irish it is called a \u0027feadóg stáin\u0027."
+                      },
+                      {
+                          "cat":  "music",
+                          "q":  "Which family of instruments does the trumpet belong to?",
+                          "a":  "Brass",
+                          "w":  [
+                                    "Strings",
+                                    "Percussion",
+                                    "Woodwind"
+                                ],
+                          "fact":  "Did you know? Trumpet players make the sound by buzzing their lips into the mouthpiece. Trombones and tubas are brass too."
+                      },
+                      {
+                          "cat":  "art",
+                          "q":  "What is the stand that holds up a painter\u0027s canvas called?",
+                          "a":  "An easel",
+                          "w":  [
+                                    "A palette",
+                                    "A frame",
+                                    "A stencil"
+                                ],
+                          "fact":  "Did you know? The word \u0027easel\u0027 comes from the Dutch word for donkey, because it carries the load for the artist!"
+                      },
+                      {
+                          "cat":  "art",
+                          "q":  "Which country was the artist Frida Kahlo from?",
+                          "a":  "Mexico",
+                          "w":  [
+                                    "Spain",
+                                    "Italy",
+                                    "France"
+                                ],
+                          "fact":  "Did you know? Frida Kahlo painted lots of self-portraits, often with flowers in her hair and her pet monkeys beside her."
                       },
                       {
                           "cat":  "irish",
-                          "q":  "What does \u0027máthair\u0027 mean in Irish?",
-                          "a":  "Mother",
+                          "q":  "What does \u0027fáilte\u0027 mean in Irish?",
+                          "a":  "Welcome",
                           "w":  [
-                                    "Father",
-                                    "Sister",
-                                    "Grandfather"
+                                    "Goodbye",
+                                    "Sorry",
+                                    "Congratulations"
                                 ],
-                          "fact":  "Did you know? \u0027Máthair\u0027 is said \u0027MAW-her\u0027. Many children in Ireland say \u0027Mam\u0027 or \u0027Mamaí\u0027."
+                          "fact":  "Did you know? \u0027Fáilte\u0027 is said \u0027FAWL-cheh\u0027. \u0027Céad míle fáilte\u0027 means \u0027a hundred thousand welcomes\u0027."
                       },
                       {
                           "cat":  "irish",
-                          "q":  "Which animal is a \u0027coinín\u0027 in Irish?",
-                          "a":  "Rabbit",
+                          "q":  "What does \u0027fuinneog\u0027 mean in Irish?",
+                          "a":  "Window",
                           "w":  [
-                                    "Squirrel",
-                                    "Hen",
-                                    "Goat"
+                                    "Door",
+                                    "Table",
+                                    "Garden"
                                 ],
-                          "fact":  "Did you know? \u0027Coinín\u0027 is said \u0027kun-EEN\u0027. Rabbits live in burrows, and a group of burrows is called a warren."
+                          "fact":  "Did you know? \u0027Fuinneog\u0027 is said \u0027FWIN-yohg\u0027. \u0027Oscail an fhuinneog\u0027 means \u0027open the window\u0027."
+                      },
+                      {
+                          "cat":  "irish",
+                          "q":  "What number is \u0027sé\u0027 in Irish?",
+                          "a":  "6",
+                          "w":  [
+                                    "2",
+                                    "4",
+                                    "7"
+                                ],
+                          "fact":  "Did you know? \u0027Sé\u0027 is said \u0027shay\u0027. It comes between \u0027cúig\u0027 (5) and \u0027seacht\u0027 (7)."
+                      },
+                      {
+                          "cat":  "irish",
+                          "q":  "Which food is \u0027cáis\u0027 in Irish?",
+                          "a":  "Cheese",
+                          "w":  [
+                                    "Cake",
+                                    "Butter",
+                                    "Carrots"
+                                ],
+                          "fact":  "Did you know? \u0027Cáis\u0027 is said \u0027kawsh\u0027. A cheese sandwich is a \u0027ceapaire cáise\u0027."
+                      },
+                      {
+                          "cat":  "irish",
+                          "q":  "Which day is \u0027Déardaoin\u0027 in Irish?",
+                          "a":  "Thursday",
+                          "w":  [
+                                    "Tuesday",
+                                    "Wednesday",
+                                    "Sunday"
+                                ],
+                          "fact":  "Did you know? \u0027Déardaoin\u0027 is said \u0027jayr-DEEN\u0027. The next day is \u0027Dé hAoine\u0027, which is Friday."
                       },
                       {
                           "cat":  "ireland",
-                          "q":  "In the Irish legend, what were the Children of Lir turned into?",
-                          "a":  "Swans",
+                          "q":  "Skellig Michael, a rocky island seen in Star Wars films, is off the coast of which county?",
+                          "a":  "Kerry",
                           "w":  [
-                                    "Seals",
-                                    "Salmon",
-                                    "Deer"
+                                    "Donegal",
+                                    "Wexford",
+                                    "Louth"
                                 ],
-                          "fact":  "Did you know? In the legend, the four children were swans for 900 years, but they kept their beautiful singing voices."
+                          "fact":  "Did you know? Monks lived on Skellig Michael over 1,000 years ago in stone huts shaped like beehives. Puffins nest there too!"
                       },
                       {
                           "cat":  "ireland",
-                          "q":  "What is the biggest lake on the island of Ireland?",
-                          "a":  "Lough Neagh",
+                          "q":  "In Irish legend, what is special about the land called Tír na nÓg?",
+                          "a":  "Nobody there grows old",
                           "w":  [
-                                    "Lough Corrib",
-                                    "Lough Derg",
-                                    "Lough Ree"
+                                    "It is always night",
+                                    "Everything is made of gold",
+                                    "Only giants live there"
                                 ],
-                          "fact":  "Did you know? Legend says Lough Neagh was made when Fionn Mac Cumhaill scooped up a huge lump of earth and threw it!"
+                          "fact":  "Did you know? Tír na nÓg means \u0027Land of the Young\u0027. In the legend, Oisín rode there on a magical white horse with Niamh."
                       },
                       {
                           "cat":  "ireland",
-                          "q":  "How many players from one team are on the pitch in a senior inter-county hurling match?",
-                          "a":  "15",
+                          "q":  "Which Irish saint is linked with a special cross woven from rushes?",
+                          "a":  "St Brigid",
                           "w":  [
-                                    "7",
-                                    "11",
-                                    "20"
+                                    "St Patrick",
+                                    "St Brendan",
+                                    "St Kevin"
                                 ],
-                          "fact":  "Did you know? In hurling, a goal is worth 3 points, and hitting the ball over the crossbar is worth 1 point."
+                          "fact":  "Did you know? Many children in Ireland make St Brigid\u0027s crosses at school for her day, 1 February."
                       },
                       {
                           "cat":  "facts",
-                          "q":  "What is a baby kangaroo called?",
-                          "a":  "A joey",
+                          "q":  "Which star is closest to Earth?",
+                          "a":  "The Sun",
                           "w":  [
-                                    "A cub",
-                                    "A kid",
-                                    "A calf"
+                                    "The North Star",
+                                    "Sirius",
+                                    "Betelgeuse"
                                 ],
-                          "fact":  "Did you know? A newborn joey is only about the size of a jellybean! It grows in its mum\u0027s pouch."
+                          "fact":  "Did you know? The Sun is a star! Its light takes about 8 minutes to reach us."
                       },
                       {
                           "cat":  "facts",
-                          "q":  "Who was the first person to walk on the Moon?",
-                          "a":  "Neil Armstrong",
+                          "q":  "What is a group of lions called?",
+                          "a":  "A pride",
                           "w":  [
-                                    "Buzz Aldrin",
-                                    "Yuri Gagarin",
-                                    "Tim Peake"
+                                    "A pack",
+                                    "A herd",
+                                    "A flock"
                                 ],
-                          "fact":  "Did you know? Neil Armstrong stepped onto the Moon in July 1969. Buzz Aldrin followed him about 20 minutes later."
+                          "fact":  "Did you know? A lion\u0027s roar is so loud that it can be heard up to 8 km away."
                       },
                       {
                           "cat":  "facts",
-                          "q":  "In Minecraft, which block do you use to build a Nether portal frame?",
-                          "a":  "Obsidian",
+                          "q":  "In the Super Mario games, what is the name of Mario\u0027s green dinosaur friend?",
+                          "a":  "Yoshi",
                           "w":  [
-                                    "Cobblestone",
-                                    "Glass",
-                                    "Sandstone"
+                                    "Toad",
+                                    "Bowser",
+                                    "Luigi"
                                 ],
-                          "fact":  "Did you know? Obsidian is real! It is a shiny black volcanic glass that forms when lava cools very quickly."
+                          "fact":  "Did you know? Yoshi first appeared in the game Super Mario World in 1990. He grabs things with his long, stretchy tongue."
                       }
                   ]
 }
